@@ -16,3 +16,11 @@ A simple password generator built with HTML, CSS and JavaScript.
 - HTML
 - CSS
 - JavaScript
+
+## Live Demo
+
+https://rumeysakoc1.github.io/password-generator/
+
+## Screenshot
+
+![Project Screenshot](screenshot.png)
